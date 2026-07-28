@@ -1,0 +1,23 @@
+# Build directory
+build/
+
+# Compiled object files
+*.o
+*.obj
+
+# Compiled binaries
+kvdb
+*.out
+*.exe
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Editor / OS cruft
+.vscode/
+.idea/
+*.swp
+.DS_Store
