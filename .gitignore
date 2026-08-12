@@ -7,14 +7,23 @@ build/
 
 # Compiled binaries
 kvdb
+database_test_suite
 *.out
 *.exe
+*.a
 
 # CMake generated files
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 Makefile
+CTestTestfile.cmake
+_deps/
+
+# GoogleTest / CMake FetchContent downloaded source (Day 19)
+googletest-src/
+googletest-build/
+googletest-subbuild/
 
 # Editor / OS cruft
 .vscode/
